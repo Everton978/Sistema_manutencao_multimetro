@@ -1,0 +1,14 @@
+﻿CREATE DATABASE DbManut;
+USE DbMANUT;
+
+CREATE TABLE Manutencao
+(
+	Od_Sirvce INT IDENTITY(1,1) PRIMARY KEY NOT NULL,
+	Place VARCHAR(50),
+	Id_equip INT NOT NULL,
+	Dt_Quebra DATE,
+	Condicao TINYINT NOT NULL,
+	Responsavel VARCHAR(80),
+	Defeito VARCHAR(80) 
+);
+
